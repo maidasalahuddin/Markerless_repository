@@ -1,0 +1,16 @@
+{
+  "n_candidates": 165,
+  "n_published": 147,
+  "global_reproduced": true,
+  "n_folds": 15,
+  "folds_identical": 15,
+  "mobi_max_missing_retained_any_fold": 0.19935691318327975,
+  "rehab_max_missing_retained_any_fold": 0.1652227722772277,
+  "min_missing_excluded_any_fold": 0.18397626112759646,
+  "input_sha256": {
+    "MOBIPHYSIO_FEATURES_ALL.csv": "2b52297bb4f8bc6b5d430fade62e6e0a16847c8a709b4d708a2784dc801ac352",
+    "REHAB24_6_REPETITION_VIEW_FEATURES_ALL.csv": "04022f2951c48992e43a83fbca5fe4132337b1dd779007618658a13ed2b7477d",
+    "MOBIPHYSIO_PRIMARY_TASK.csv": "1da1b063fb9a3705b30a647057663eddfa41bde12740a12f78daba7d51d3148d",
+    "REHAB24_6_PRIMARY_TASK.csv": "66ca982d52d5050d70f17002275c262e777e2e659048cd25b7431b12ddd6ef14"
+  }
+}
